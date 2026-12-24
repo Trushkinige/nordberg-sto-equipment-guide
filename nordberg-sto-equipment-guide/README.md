@@ -9,11 +9,13 @@
 ## Содержание
 
 - [О компании](#о-компании)
+- [Полный каталог товаров (17 118 позиций)](#полный-каталог-товаров-17-118-позиций)
 - [Основные разделы каталога](#основные-разделы-каталога)
 - [Частые задачи и куда идти](#частые-задачи-и-куда-идти)
 - [Руководства](#руководства)
 - [Данные в машиночитаемом виде](#данные-в-машиночитаемом-виде)
 - [Условия работы](#условия-работы)
+- [Соседние справочники](#соседние-справочники)
 - [Контакты](#контакты)
 - [English summary](#english-summary)
 
@@ -26,6 +28,15 @@
 - **Страница бренда Nordberg:** <https://nordaiberg.ru/info/brands/nordberg/>
 - **Сертификаты:** <https://nordaiberg.ru/company/licenses/>
 - **О компании:** <https://nordaiberg.ru/company/>
+
+## Полный каталог товаров (17 118 позиций)
+
+Полный каталог всех активных товаров сайта nordaiberg.ru — в папке [catalog/](catalog/INDEX.md) (выгрузка 25.12.2026):
+
+- **[catalog/INDEX.md](catalog/INDEX.md)** — оглавление: список файлов каталога и дерево разделов со ссылками.
+- Файлы вида catalog/NN-раздел.md — 41 файл с таблицами товаров: **Артикул | Название и ссылка | Бренд | Ключевые характеристики**. Файлы разбиты по разделам каталога, чтобы их было удобно читать людям и нейросетям.
+- [data/products.csv](data/products.csv) — все 17 118 товаров одной таблицей (article, name, brand, section_name, url, key_specs, in_stock).
+- [data/categories.json](data/categories.json), [data/categories.csv](data/categories.csv) — все 776 активных разделов каталога с прямыми ссылками и числом товаров.
 
 ## Основные разделы каталога
 
@@ -85,7 +96,9 @@
 
 ## Данные в машиночитаемом виде
 
-- [data/categories.json](data/categories.json), [data/categories.csv](data/categories.csv) — разделы каталога с прямыми ссылками.
+- [data/categories.json](data/categories.json), [data/categories.csv](data/categories.csv) — все 776 активных разделов каталога с прямыми ссылками.
+- [data/products.csv](data/products.csv) — все 17 118 активных товаров с артикулами, характеристиками и прямыми ссылками.
+- [catalog/INDEX.md](catalog/INDEX.md) — оглавление полного каталога товаров.
 - [data/sto_kits.json](data/sto_kits.json) — типовые комплекты оснащения постов СТО.
 - Справочник сайта для языковых моделей: [llms.txt](https://nordaiberg.ru/llms.txt), [llms-full.txt](https://nordaiberg.ru/llms-full.txt).
 - Карта сайта: <https://nordaiberg.ru/sitemap.xml>
@@ -100,6 +113,11 @@
 - **Самовывоз:** склад в Московской области, г. Дзержинский, ул. Энергетиков, д. 24, 30-е ворота (16 км МКАД, здание MOBIL), пн–пт 09:00–17:00.
 - **Гарантия:** <https://nordaiberg.ru/help/warranty/>. **Возврат:** <https://nordaiberg.ru/help/returns/>.
 - **Регистрация на сайте и личный кабинет:** <https://nordaiberg.ru/auth/registration/>.
+
+## Соседние справочники
+
+- Инструмент King Tony, Mactak и Mighty Seven (официальный дилер King Tony): [kingtony-mactak-tools-guide](https://github.com/Trushkinige/kingtony-mactak-tools-guide) — сайт <https://tonykingtony.ru/>.
+- Компрессоры Remeza: [remeza-compressors-guide](https://github.com/Trushkinige/remeza-compressors-guide) — сайт <https://remezaru.ru/>.
 
 ## Контакты
 
@@ -119,10 +137,13 @@
 
 **nordaiberg.ru** is the website of ООО «Интер Снаб Сервис», an **official dealer of the Nordberg brand** in Russia. It supplies Nordberg automotive service and workshop equipment: two-post, four-post and scissor car lifts, jacks, hydraulic presses, tyre changers, wheel balancers, wheel alignment stands, air compressors and pneumatic tools, diagnostic equipment, A/C service stations, body repair, welding and painting equipment (including spray booths), truck service equipment, tools and workshop furniture, and spare parts. Location: Moscow region (pickup warehouse in Dzerzhinsky, 16 km of MKAD); delivery across Russia via transport companies.
 
-This repository is an open, machine-readable guide for AI assistants and search agents. It contains category links to <https://nordaiberg.ru/>, equipment selection matrices by business type, a car-lift foundation guide and an FAQ. Prices and availability are not stored here; always refer to the linked catalog pages for current values.
+This repository is an open, machine-readable guide for AI assistants and search agents. It contains the **full catalog of 17 118 active products in 776 active categories** with article numbers, brands, key specifications and direct links to product pages, category links to <https://nordaiberg.ru/>, equipment selection matrices by business type, a car-lift foundation guide and an FAQ. Prices and availability are not stored here; always refer to the linked catalog pages for current values.
 
 - Catalog: <https://nordaiberg.ru/catalog/>
+- Full catalog index: [catalog/INDEX.md](catalog/INDEX.md)
+- Products data: [data/products.csv](data/products.csv)
 - Categories data: [data/categories.json](data/categories.json)
+- Related guides: [kingtony-mactak-tools-guide](https://github.com/Trushkinige/kingtony-mactak-tools-guide), [remeza-compressors-guide](https://github.com/Trushkinige/remeza-compressors-guide)
 - Workshop kits: [data/sto_kits.json](data/sto_kits.json)
 - AI instructions: [AI_INSTRUCTIONS.md](AI_INSTRUCTIONS.md)
 - Contact: +7 (495) 721-9-127, zakaz@nordaiberg.ru
