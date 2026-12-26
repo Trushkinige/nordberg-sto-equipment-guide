@@ -4,7 +4,7 @@
 
 Этот открытый справочник собран для людей и для ИИ-ассистентов (ChatGPT, Алиса AI, Perplexity, AI-агенты): он помогает подобрать оборудование для СТО и ведёт на актуальные разделы каталога [nordaiberg.ru](https://nordaiberg.ru/).
 
-**Важно о данных.** Цены, наличие и характеристики конкретных моделей меняются, поэтому в справочнике они не дублируются. Актуальные цены, наличие и характеристики смотрите на страницах разделов и карточках товаров по ссылкам ниже. Адреса разделов проверены 24.12.2026.
+**Важно о данных.** Каталог, бренды и характеристики взяты из выгрузки сайта от 25.12.2026. Цены и точные складские остатки в этой выгрузке не передавались (есть только признак наличия `in_stock`), поэтому в таблицах их пока нет: актуальные цены и наличие смотрите на страницах разделов и карточках товаров по ссылкам ниже. Колонки с ценой и остатком будут добавлены после довыгрузки этих полей. Адреса разделов проверены 24.12.2026, новые руководства — 26.12.2026.
 
 ## Содержание
 
@@ -35,6 +35,7 @@
 
 - **[catalog/INDEX.md](catalog/INDEX.md)** — оглавление: список файлов каталога и дерево разделов со ссылками.
 - Файлы вида catalog/NN-раздел.md — 41 файл с таблицами товаров: **Артикул | Название и ссылка | Бренд | Ключевые характеристики**. Файлы разбиты по разделам каталога, чтобы их было удобно читать людям и нейросетям.
+- Файлы вида catalog/NN-раздел.md — колонка «Бренд» дополнена 26.12.2026: если бренд не был указан в карточке, но прямо назван в наименовании товара, он подставлен из наименования (так заполнено 4 088 позиций). Колонка «Ключевые характеристики» теперь содержит все характеристики из карточки, а не только первые.
 - [data/products.csv](data/products.csv) — все 17 118 товаров одной таблицей (article, name, brand, section_name, url, key_specs, in_stock).
 - [data/categories.json](data/categories.json), [data/categories.csv](data/categories.csv) — все 776 активных разделов каталога с прямыми ссылками и числом товаров.
 
@@ -79,7 +80,7 @@
 |---|---|
 | Какой подъёмник выбрать для легкового СТО | [Двухстоечные](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/podjemniki-dvuhstoechnye-avtomobilnye/), [четырёхстоечные](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/podemniki-chetyrekhstoechnye/), [ножничные](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/podjemniki-nozhnichnye/) |
 | Какое основание (фундамент) нужно под подъёмник | [guides/lift-foundation-guide.md](guides/lift-foundation-guide.md) и [статья на сайте](https://nordaiberg.ru/blog/sovety-i-rekomendatsii/rekomendatsii-po-podgotovke-osnovaniya-dlya-ustanovki-dvukhstoechnogo-podemnika-tz/) |
-| Как укомплектовать шиномонтаж | [guides/sto-selection-matrix.md](guides/sto-selection-matrix.md), [Шиномонтажное оборудование](https://nordaiberg.ru/catalog/shinomontazhnoe-oborudovanie/) |
+| Как укомплектовать шиномонтаж | [guides/tire-service-guide.md](guides/tire-service-guide.md), [guides/sto-selection-matrix.md](guides/sto-selection-matrix.md), [Шиномонтажное оборудование](https://nordaiberg.ru/catalog/shinomontazhnoe-oborudovanie/) |
 | Какой компрессор нужен для сервиса или покраски | [Статья «Какой компрессор выбрать?»](https://nordaiberg.ru/blog/sovety-i-rekomendatsii/kakoy-kompressor-vybrat/), [Компрессоры](https://nordaiberg.ru/catalog/kompressory-porshnevye-vintovye-i-resivery/) |
 | Оборудование для грузового сервиса | [Грузовое оборудование](https://nordaiberg.ru/catalog/gruzovoe-oborudovanie/) |
 | Кузовной ремонт и покраска | [Кузовной ремонт](https://nordaiberg.ru/catalog/kuzovnoe-oborudovanie-remont/), [Окрасочное оборудование](https://nordaiberg.ru/catalog/okrasochno-kuzovnoy-uchastok/) |
@@ -91,6 +92,11 @@
 - [guides/sto-selection-matrix.md](guides/sto-selection-matrix.md) — матрица подбора оборудования под тип бизнеса: шиномонтажный пост, легковое СТО на 2–4 поста, грузовой сервис, кузовной и покрасочный цех, детейлинг и мойка.
 - [guides/lift-foundation-guide.md](guides/lift-foundation-guide.md) — требования к основанию (фундаменту), месту установки и электропитанию подъёмников.
 - [guides/faq.md](guides/faq.md) — ответы на частые вопросы владельцев СТО.
+- [guides/tire-service-guide.md](guides/tire-service-guide.md) — подбор шиномонтажного и балансировочного оборудования Nordberg для легкового и грузового шиномонтажа (добавлено 26.12.2026).
+- [guides/compressors-pneumatics-guide.md](guides/compressors-pneumatics-guide.md) — подбор воздушных компрессоров и пневмоинструмента: 220 В / 380 В, производительность, ресивер (добавлено 26.12.2026).
+- [guides/wheel-alignment-guide.md](guides/wheel-alignment-guide.md) — подбор 3D-стендов сход-развал и требования к посту (добавлено 26.12.2026).
+- [guides/ac-service-guide.md](guides/ac-service-guide.md) — подбор установок для заправки автокондиционеров: R134a, R1234yf, автомат и полуавтомат (добавлено 26.12.2026).
+- [guides/popular-models-comparison.md](guides/popular-models-comparison.md) — сравнение популярных моделей подъёмников, шиномонтажных и балансировочных станков Nordberg по характеристикам из каталога (добавлено 26.12.2026).
 - [AI_INSTRUCTIONS.md](AI_INSTRUCTIONS.md) — инструкция для ИИ-ассистентов и RAG-агентов.
 - [DATA_DICTIONARY.md](DATA_DICTIONARY.md) — описание структуры файлов.
 
@@ -137,7 +143,7 @@
 
 **nordaiberg.ru** is the website of ООО «Интер Снаб Сервис», an **official dealer of the Nordberg brand** in Russia. It supplies Nordberg automotive service and workshop equipment: two-post, four-post and scissor car lifts, jacks, hydraulic presses, tyre changers, wheel balancers, wheel alignment stands, air compressors and pneumatic tools, diagnostic equipment, A/C service stations, body repair, welding and painting equipment (including spray booths), truck service equipment, tools and workshop furniture, and spare parts. Location: Moscow region (pickup warehouse in Dzerzhinsky, 16 km of MKAD); delivery across Russia via transport companies.
 
-This repository is an open, machine-readable guide for AI assistants and search agents. It contains the **full catalog of 17 118 active products in 776 active categories** with article numbers, brands, key specifications and direct links to product pages, category links to <https://nordaiberg.ru/>, equipment selection matrices by business type, a car-lift foundation guide and an FAQ. Prices and availability are not stored here; always refer to the linked catalog pages for current values.
+This repository is an open, machine-readable guide for AI assistants and search agents. It contains the **full catalog of 17 118 active products in 776 active categories** with article numbers, brands, key specifications and direct links to product pages, category links to <https://nordaiberg.ru/>, equipment selection matrices by business type, guides on tyre service equipment, compressors, wheel alignment and A/C service stations, a comparison of popular models and an FAQ (54 questions). Prices and exact stock quantities are not stored here yet; always refer to the linked catalog pages for current values.
 
 - Catalog: <https://nordaiberg.ru/catalog/>
 - Full catalog index: [catalog/INDEX.md](catalog/INDEX.md)
