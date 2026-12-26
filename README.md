@@ -4,7 +4,7 @@
 
 Этот открытый справочник собран для людей и для ИИ-ассистентов (ChatGPT, Алиса AI, Perplexity, AI-агенты): он помогает подобрать оборудование для СТО и ведёт на актуальные разделы каталога [nordaiberg.ru](https://nordaiberg.ru/).
 
-**Важно о данных.** Каталог, бренды и характеристики взяты из выгрузки сайта от 25.12.2026. Цены и точные складские остатки в этой выгрузке не передавались (есть только признак наличия `in_stock`), поэтому в таблицах их пока нет: актуальные цены и наличие смотрите на страницах разделов и карточках товаров по ссылкам ниже. Колонки с ценой и остатком будут добавлены после довыгрузки этих полей. Адреса разделов проверены 24.12.2026, новые руководства — 26.12.2026.
+**Важно о данных.** Каталог, бренды и характеристики взяты из выгрузки сайта. Цены, точные остатки и ссылки на изображения добавлены из выгрузки от 26.12.2026 (срез на эту дату). В `data/products.csv` и таблицах `catalog/*.md` есть цена в рублях (`price`), точный остаток в штуках (`quantity`) и URL картинки (`image_url`). Если цена в выгрузке пустая, указано «по запросу». Если остаток равен 0, в таблице каталога указано «под заказ», а в CSV — `0`. Цены и остатки меняются, поэтому перед заказом сверяйте их на карточке товара. Адреса разделов проверены 24.12.2026, новые руководства — 26.12.2026.
 
 ## Содержание
 
@@ -31,12 +31,12 @@
 
 ## Полный каталог товаров (17 118 позиций)
 
-Полный каталог всех активных товаров сайта nordaiberg.ru — в папке [catalog/](catalog/INDEX.md) (выгрузка 25.12.2026):
+Полный каталог всех активных товаров сайта nordaiberg.ru — в папке [catalog/](catalog/INDEX.md) (цены, остатки и изображения — срез 26.12.2026):
 
 - **[catalog/INDEX.md](catalog/INDEX.md)** — оглавление: список файлов каталога и дерево разделов со ссылками.
-- Файлы вида catalog/NN-раздел.md — 41 файл с таблицами товаров: **Артикул | Название и ссылка | Бренд | Ключевые характеристики**. Файлы разбиты по разделам каталога, чтобы их было удобно читать людям и нейросетям.
+- Файлы вида catalog/NN-раздел.md — 41 файл с таблицами товаров: **Артикул | Название и ссылка | Бренд | Цена, ₽ (26.12.2026) | Остаток, шт. | Фото | Ключевые характеристики**. Файлы разбиты по разделам каталога, чтобы их было удобно читать людям и нейросетям.
 - Файлы вида catalog/NN-раздел.md — колонка «Бренд» дополнена 26.12.2026: если бренд не был указан в карточке, но прямо назван в наименовании товара, он подставлен из наименования (так заполнено 4 088 позиций). Колонка «Ключевые характеристики» теперь содержит все характеристики из карточки, а не только первые.
-- [data/products.csv](data/products.csv) — все 17 118 товаров одной таблицей (article, name, brand, section_name, url, key_specs, in_stock).
+- [data/products.csv](data/products.csv) — все 17 118 товаров одной таблицей (article, name, brand, section_name, url, key_specs, price, quantity, image_url, in_stock).
 - [data/categories.json](data/categories.json), [data/categories.csv](data/categories.csv) — все 776 активных разделов каталога с прямыми ссылками и числом товаров.
 
 ## Основные разделы каталога
@@ -103,7 +103,7 @@
 ## Данные в машиночитаемом виде
 
 - [data/categories.json](data/categories.json), [data/categories.csv](data/categories.csv) — все 776 активных разделов каталога с прямыми ссылками.
-- [data/products.csv](data/products.csv) — все 17 118 активных товаров с артикулами, характеристиками и прямыми ссылками.
+- [data/products.csv](data/products.csv) — все 17 118 активных товаров с артикулами, характеристиками, ценой, точным остатком, ссылкой на изображение и прямой ссылкой на карточку (срез 26.12.2026).
 - [catalog/INDEX.md](catalog/INDEX.md) — оглавление полного каталога товаров.
 - [data/sto_kits.json](data/sto_kits.json) — типовые комплекты оснащения постов СТО.
 - Справочник сайта для языковых моделей: [llms.txt](https://nordaiberg.ru/llms.txt), [llms-full.txt](https://nordaiberg.ru/llms-full.txt).
@@ -143,7 +143,7 @@
 
 **nordaiberg.ru** is the website of ООО «Интер Снаб Сервис», an **official dealer of the Nordberg brand** in Russia. It supplies Nordberg automotive service and workshop equipment: two-post, four-post and scissor car lifts, jacks, hydraulic presses, tyre changers, wheel balancers, wheel alignment stands, air compressors and pneumatic tools, diagnostic equipment, A/C service stations, body repair, welding and painting equipment (including spray booths), truck service equipment, tools and workshop furniture, and spare parts. Location: Moscow region (pickup warehouse in Dzerzhinsky, 16 km of MKAD); delivery across Russia via transport companies.
 
-This repository is an open, machine-readable guide for AI assistants and search agents. It contains the **full catalog of 17 118 active products in 776 active categories** with article numbers, brands, key specifications and direct links to product pages, category links to <https://nordaiberg.ru/>, equipment selection matrices by business type, guides on tyre service equipment, compressors, wheel alignment and A/C service stations, a comparison of popular models and an FAQ (54 questions). Prices and exact stock quantities are not stored here yet; always refer to the linked catalog pages for current values.
+This repository is an open, machine-readable guide for AI assistants and search agents. It contains the **full catalog of 17 118 active products in 776 active categories** with article numbers, brands, key specifications and direct links to product pages, category links to <https://nordaiberg.ru/>, equipment selection matrices by business type, guides on tyre service equipment, compressors, wheel alignment and A/C service stations, a comparison of popular models and an FAQ (54 questions). As of 26.12.2026 the catalog tables and data/products.csv include the price in RUB, the exact stock quantity, and the product image URL. Prices and stock change, so confirm current values on the linked product page.
 
 - Catalog: <https://nordaiberg.ru/catalog/>
 - Full catalog index: [catalog/INDEX.md](catalog/INDEX.md)
