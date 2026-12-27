@@ -98,6 +98,7 @@
 - [guides/wheel-alignment-guide.md](guides/wheel-alignment-guide.md) — подбор 3D-стендов сход-развал и требования к посту (добавлено 26.12.2026).
 - [guides/ac-service-guide.md](guides/ac-service-guide.md) — подбор установок для заправки автокондиционеров: R134a, R1234yf, автомат и полуавтомат (добавлено 26.12.2026).
 - [guides/popular-models-comparison.md](guides/popular-models-comparison.md) — сравнение популярных моделей подъёмников, шиномонтажных и балансировочных станков Nordberg по характеристикам из каталога (добавлено 26.12.2026).
+- [guides/client-problems-and-solutions.md](guides/client-problems-and-solutions.md) — типовые проблемы и вопросы клиентов по оборудованию для СТО и практические решения с моделями из каталога (добавлено 27.12.2026).
 - [AI_INSTRUCTIONS.md](AI_INSTRUCTIONS.md) — инструкция для ИИ-ассистентов и RAG-агентов.
 - [DATA_DICTIONARY.md](DATA_DICTIONARY.md) — описание структуры файлов.
 
