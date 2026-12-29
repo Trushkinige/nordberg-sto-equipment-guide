@@ -177,3 +177,24 @@ NF17 — автоматическая установка для легковых
 
 ### 54. Где посмотреть полный список товаров с характеристиками?
 В этом справочнике: [catalog/INDEX.md](../catalog/INDEX.md) и [data/products.csv](../data/products.csv). Актуальные цены и наличие — на страницах каталога <https://nordaiberg.ru/catalog/>.
+
+### 55. Как спланировать расстановку оборудования в боксе СТО до покупки?
+Воспользуйтесь бесплатным [3D-конструктором СТО на nordaiberg.ru](https://nordaiberg.ru/3d/): можно задать размеры помещения, расставить подъёмники, шиномонтажный и балансировочный станки, стенд сход-развал, компрессор и мебель, чтобы заранее проверить проезды и расстояния до стен.
+
+### 56. Какой гидравлический пресс выбрать для автосервиса: 10, 20, 30 или 50 тонн?
+Для базового легкового СТО подходит напольный пресс на **20 тонн** (например, [NORDBERG N3620](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/pressy-gidravlicheskie/342787/)); если обслуживаются внедорожники и лёгкий коммерческий транспорт — берите **30 тонн** ([NORDBERG N3630](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/pressy-gidravlicheskie/342777/)); для грузового сервиса нужен **50 тонн** с пневмогидравлическим приводом ([NORDBERG N3550A](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/pressy-gidravlicheskie/343456/)). Подробный разбор: [jacks-presses-fluids-guide.md](jacks-presses-fluids-guide.md).
+
+### 57. Чем отличается подкатной домкрат с системой быстрого подъёма от обычного?
+В домкрате с быстрым подъёмом установлен двухпоршневой насос: без нагрузки подхват поднимается до порога автомобиля за 2–3 качка рукоятки, а под нагрузкой автоматически включается силовой поршень. На шиномонтаже это заметно экономит время механика. Примеры: [NORDBERG N3203](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/domkraty-podkatnye/344260/) и [NORDBERG N32030G](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/domkraty-podkatnye/343827/).
+
+### 58. Какую трансмиссионную стойку выбрать для снятия КПП под двухстоечным подъёмником?
+Для легковых автомобилей обычно достаточно стойки на 0,5 т ([NORDBERG N3405](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/stoyki-transmissionnye/345731/) или [N3406](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/stoyki-transmissionnye/344266/)); для кроссоверов, тяжёлых АКПП и подрамников берите 1–1,5 т ([N3410](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/stoyki-transmissionnye/345960/) или [N3411](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/stoyki-transmissionnye/345410/)). Подробно: [jacks-presses-fluids-guide.md](jacks-presses-fluids-guide.md).
+
+### 59. В чём разница между установками замены масла в АКПП с полным замещением и ручным управлением?
+Автоматическая станция (например, [NORDBERG CMA35S](https://nordaiberg.ru/catalog/slesarnyy-uchastok/oborudovanie-dlya-zameny-tekhnicheskikh-zhidkostey/ustanovki-dlya-zameny-masla-v-akpp/344823/)) сама согласует подачу свежего и отбор старого масла по электронным весам и датчикам давления, снижая риск ошибки оператора. Установка с ручным контролем ([NORDBERG CMT32EB](https://nordaiberg.ru/catalog/slesarnyy-uchastok/oborudovanie-dlya-zameny-tekhnicheskikh-zhidkostey/ustanovki-dlya-zameny-masla-v-akpp/345473/)) дешевле, но требует постоянного контроля манометров и смотровых трубок механиком.
+
+### 60. Как выбрать установку для замены охлаждающей и тормозной жидкости на посту ТО?
+Для полной замены антифриза без завоздушивания системы смотрите раздел [Установки для замены охлаждающей жидкости](https://nordaiberg.ru/catalog/slesarnyy-uchastok/oborudovanie-dlya-zameny-tekhnicheskikh-zhidkostey/ustanovki-dlya-zameny-okhlazhdayushchey-zhidkosti/); для прокачки тормозов и систем ABS силами одного механика — раздел [Установки для замены тормозной жидкости](https://nordaiberg.ru/catalog/slesarnyy-uchastok/oborudovanie-dlya-zameny-tekhnicheskikh-zhidkostey/ustanovki-dlya-zameny-tormoznoy-zhidkosti/).
+
+### 61. Какие запчасти и ремкомплекты к прессам, домкратам и подъёмникам NORDBERG есть в наличии?
+В каталоге выделены отдельные разделы запчастей к каждому виду оборудования: [для гидравлических прессов](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/pressy-gidravlicheskie/zp-k-gidravlicheskim-pressam/), [для подкатных домкратов](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/domkraty-podkatnye/zapchasti-dlya-domkratov/), [для трансмиссионных стоек](https://nordaiberg.ru/catalog/podjemnoe-oborudovanie/stoyki-transmissionnye/zapchasti-dlya-transmissionnoy-stoyki/) и общий раздел запчастей на [nordaiberg.ru](https://nordaiberg.ru/catalog/).
