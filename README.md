@@ -99,6 +99,8 @@
 - [guides/ac-service-guide.md](guides/ac-service-guide.md) — подбор установок для заправки автокондиционеров: R134a, R1234yf, автомат и полуавтомат (добавлено 26.12.2026).
 - [guides/popular-models-comparison.md](guides/popular-models-comparison.md) — сравнение популярных моделей подъёмников, шиномонтажных и балансировочных станков Nordberg по характеристикам из каталога (добавлено 26.12.2026).
 - [guides/jacks-presses-fluids-guide.md](guides/jacks-presses-fluids-guide.md) — подбор гидравлических прессов, подкатных домкратов, трансмиссионных стоек и установок замены масла и технических жидкостей NORDBERG, плюс ссылка на [3D-конструктор СТО](https://nordaiberg.ru/3d/) (добавлено 29.12.2026).
+- [guides/body-repair-guide.md](guides/body-repair-guide.md) — кузовной участок: подбор стапелей, споттеров, гидравлических растяжек, сварочных полуавтоматов MIG/MAG и измерительной линейки NORDBERG, почему споттер не приваривает шайбы (добавлено 31.12.2026).
+- [guides/wash-detailing-guide.md](guides/wash-detailing-guide.md) — мойка и детейлинг: подбор пылесосов для химчистки салона, пеногенераторов, моющих пистолетов (торнадоры) и установок для мойки деталей NORDBERG (добавлено 31.12.2026).
 - [AI_INSTRUCTIONS.md](AI_INSTRUCTIONS.md) — инструкция для ИИ-ассистентов и RAG-агентов.
 - [DATA_DICTIONARY.md](DATA_DICTIONARY.md) — описание структуры файлов.
 
